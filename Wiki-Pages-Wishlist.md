@@ -1,0 +1,45 @@
+# Wishlist
+
+These are pages we want on the wiki:
+
+- What is QERM (first page, maybe the home page)
+- Soup recipes (by season)
+- QERM students
+    - Alumni profiles and career paths 
+    - pictures from retreats
+    - Interviews of current students
+        - why did you decide to come to QERM?
+        - what do you like/not like about it?
+        - what is your background? academic/job/career
+- First year advisor searching
+- Course recommendations/reviews
+- Living in Seattle page (housing, neighborhoods people like, family is visiting where to take them, etc.)
+    - resources
+        - utility discount program
+        - 
+- QERM publications/ presentations page
+- Departments
+    - What being in SAFS, SEFS, BIO, etc. is like
+    - how is UW organized (hint: it's not)
+- What to do if you get rejected - it is normal!
+- Funding
+    - TA
+    - grants
+    - fellowships
+    - 
+- how?
+- 597 seminar tutorials (links to them, with years/dates b/c these will become dead links)
+- Applying to QERM? Read this page
+- Navigating grad school/the program (before & in & after)
+    - Choosing thesis topics
+    - Choosing an advisor
+    - Scripts for contacting professors 
+    - TAing
+    - Real talk: difficulties of graduate school, resources for conflict, mental health, etc. 
+    - Discussion of people's general exam, master's bypass, etc. 
+    - Choosing committee members & GSR
+    - 
+- Learning resources
+    - books
+    - yt channels
+    - online tutorials, courses
