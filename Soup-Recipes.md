@@ -7,6 +7,10 @@ The greatest and best tradition of QERM is a weekly "soup" where one graduate st
 
 # Winter Soups 
 
+* [Is pizza a soup?](https://www.pagliacci.com/) According to former QERMie Lee, the answer is "yes" and it has been served at soup in the past.
+<img src="https://pagliacci.imgix.net/Mobile/Thumbnail/Pizza/Extra_Pepperoni.jpg?w=720" width="150" height="200">
+
+
 # Spring Soups 
 
 * [A very, very pink summer borscht](https://www.foodnetwork.com/recipes/ina-garten/summer-borscht-recipe-1947169). It is best to avoid this recipe if you don't like sour cream. 
