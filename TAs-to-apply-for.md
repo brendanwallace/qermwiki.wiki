@@ -1,7 +1,6 @@
 QSCI 291 - Calculus (differentiation)
-   Professor Jay Johnson
-      Responsibilities include holding 4 hours of office hours every week, conducting quizzes every week, conducting exams twice a quarter, grading 
-      quizzes and exams (answers and rubrics are provided), and occasionally cover lectures. 
+> Professor Jay Johnson
+> > Responsibilities include holding 4 hours of office hours every week, conducting quizzes every week, conducting exams twice a quarter, grading quizzes and exams (answers and rubrics are provided), and occasionally cover lectures. 
 
    Professor Andrew Berdahl
       Responsibilities include attending sessions to come up with quiz and exam questions (one hour every week), making solutions for quizzes and exams, 
