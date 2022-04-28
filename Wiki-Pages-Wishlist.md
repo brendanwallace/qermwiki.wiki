@@ -3,6 +3,7 @@
 These are pages we want on the wiki:
 
 - What is QERM (first page, maybe the home page)
+    - history of QERM
 - Soup recipes (by season)
 - QERM students
     - Alumni profiles and career paths 
@@ -12,7 +13,13 @@ These are pages we want on the wiki:
         - what do you like/not like about it?
         - what is your background? academic/job/career
 - First year advisor searching
+- Email listserves (which to subscribe to, which to unsubscribe from)
+- Seminars
+- Conferences
+- Software recommendations/reviews
 - Course recommendations/reviews
+    - ecology electives
+    - other electives
 - Living in Seattle page (housing, neighborhoods people like, family is visiting where to take them, etc.)
     - resources
         - utility discount program
@@ -28,9 +35,11 @@ These are pages we want on the wiki:
     - fellowships
     - 
 - how?
-- 597 seminar tutorials (links to them, with years/dates b/c these will become dead links)
+- 597 seminar tutorials
+    - 597 tutorials **are** wiki pages: avoid linking to external pages
 - Applying to QERM? Read this page
 - Navigating grad school/the program (before & in & after)
+    - First year curriculum, things to review
     - Choosing thesis topics
     - Choosing an advisor
     - Scripts for contacting professors 
