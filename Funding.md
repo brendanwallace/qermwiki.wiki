@@ -21,7 +21,7 @@ And here are some extensive lists of fellowships specific to [M.S.](https://path
 
 # Teaching Assistant (TA) 
 
-TAing can serve as a source of funding as provides a stipend and tuition waiver. It is also a great way to gain valuable teaching experience on the long road to professorship. Many students ending up TAing for courses in the [Center for Quantitative Science](https://quantitative.uw.edu/). 
+TAing can serve as a source of funding as provides a stipend and tuition waiver. It is also a great way to gain valuable teaching experience on the long road to professorship. Many students ending up TAing for courses in the [Center for Quantitative Science](https://quantitative.uw.edu/). Below are some specific courses QERMies have enjoyed TAing for. 
 
 QSCI 291 - Calculus (differentiation)
 > Professor - Jay Johnson
