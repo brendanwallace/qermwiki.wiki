@@ -10,10 +10,10 @@ Some of the most frequent fellowships received by QERM students are listed below
  * 1 year of support and training (salary and tuition) and training in actionable science. 
  * Students should apply if their research is relevant to management decisions related to identifying and addressing climate impacts on Northwest natural and cultural resource management. 
 3. [NMFS-Sea Grant Joint Fellowship Program](https://seagrant.noaa.gov/NMFS-SG-Fellowship#:~:text=The%20NMFS%2DSea%20Grant%20Fellowship,systems%20of%20living%20marine%20resources.) 
- * 2 years of support for masters students and 3 years of support for PhD students. Deadline is around January each year. 
+ * 2 years of support for masters students and 3 years of support for PhD students (salary and tuition). Deadline is around January each year. 
  * Students should consider applying if their research involves studying population and ecosystem dynamics of fish populations and marine ecosystems to better assess fishery stock conditions and dynamics. 
 4. [Dr. Nancy Foster Scholarship Program](https://fosterscholars.noaa.gov/) 
- * 
+ * 2 years of support for masters students and 4 years of support for PhD students (salary and tuition). Deadline is around October each year.
  * Students should consider applying if their research relates to oceanography, marine biology, maritime archaeology. 
 
 And here are some extensive lists of fellowships specific to [M.S.](https://pathwaystoscience.org/programs.aspx?u=GradMasters_Graduate+Students+%28Masters%29&r=&s=&i=&sa=either&p=YesPortable&o=either&c=either&f=&dd=&ft=&submit=y&adv=adv) or [Ph.D.](https://pathwaystoscience.org/programs.aspx?u=GradPhDs_Graduate+Students+%28PhD%29&r=&s=&i=&sa=either&p=YesPortable&o=either&c=either&f=&dd=&ft=&submit=y&adv=adv) students. Also note that the [UW Graduate Funding Information Service](https://guides.lib.uw.edu/research/gfis) is a great resource for current and admitted UW graduate students to help identify and locate funding opportunities.
