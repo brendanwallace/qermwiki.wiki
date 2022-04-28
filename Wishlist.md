@@ -52,7 +52,7 @@ These are pages we want on the wiki:
 - 597 seminar tutorials
     - 597 tutorials **are** wiki pages: avoid linking to external pages
 - Applying to QERM? Read this page
-
+    - Which professors have responded to cold emails from prospective students (in our collective experiences)
 - Learning resources
     - books
     - yt channels
