@@ -1,0 +1,7 @@
+Many QERM students apply for and receive various fellowships. Some fellowships are geared towards specific research themes, such as freshwater research, while other fellowships are more broad and allow applications across all disciplines. Some of the most frequent fellowships received by QERM students are listed below: 
+
+1) National Science Foundation Graduate Research Fellowship Award (NSF GRFP)
+The National Science Foundation’s Graduate Research Fellowship Program (GRFP) offers 3 years of support for graduate students (~$34K salary, $12K toward tuition, and some travel/internship opportunities) to be used over a 5-year period. Note that eligibility rules have changed for the GRFP and now all graduate students can only apply once during their 1st or 2nd year.
+
+There is an NSF GRFP Workshops offered each fall to prepare students to apply for the NSF GRFP:
+The program is highly competitive, with a ~6.5% funding rate, and the application process is time-consuming and somewhat unique. Applicants can greatly benefit from advice, mentorship, and feedback from GRFP fellows and faculty. This fall, we will be leading a workshop designed to help applicants through the process. We pair applicants with mentors (including GRFP fellows, recipients of national fellowship programs, and post-doctoral researchers) for feedback and advice on GRFP applications. We also walk applicants through the components of the application, and have guest-faculty speakers, all under the theme of discussing what makes a successful application. 
