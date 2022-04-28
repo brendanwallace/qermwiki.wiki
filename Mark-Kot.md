@@ -1,0 +1,1 @@
+Mark Kot is a professor in the AMATH department and a member of QERM faculty.
