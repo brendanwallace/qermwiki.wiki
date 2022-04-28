@@ -10,4 +10,4 @@ The greatest and best tradition of QERM is a weekly "soup" where one graduate st
 # Spring Soups 
 
 * [A very, very pink summer borscht](https://www.foodnetwork.com/recipes/ina-garten/summer-borscht-recipe-1947169). It is best to avoid this recipe if you don't like sour cream. 
-<img src="https://food.fnr.sndimg.com/content/dam/images/food/fullset/2007/2/8/0/ig0805_soup.jpg.rend.hgtvcom.826.620.suffix/1396643717441.jpeg" width="150" height="150">
+<img src="https://food.fnr.sndimg.com/content/dam/images/food/fullset/2007/2/8/0/ig0805_soup.jpg.rend.hgtvcom.826.620.suffix/1396643717441.jpeg" width="200" height="200">
