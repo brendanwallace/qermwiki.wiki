@@ -1,3 +1,6 @@
-### Housing
 
-Yian: I would recommend the Radford court (https://www.radfordcourt.com/) apartments. This is a community close to the beautiful Magnuson Park and the Burke-Gilman Trail.
+So you're going to be living in Seattle! Here is a QERM-student-curated guide of things that may help you navigate life in the city. 
+
+- [[Housing]]
+- [[Things to do]]
+- [[Seattle resources]]
