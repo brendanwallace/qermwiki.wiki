@@ -1,6 +1,8 @@
-# What is QERM?
+# QERM History
 
 The Quantitative Ecology & Resource Management (QERM) program is an interdisciplinary graduate program at the [University of Washington](https://uw.edu). It is in the [Center for Quantitative Science](https://quantitative.uw.edu) and a part of the [College of the Environment](https://environment.uw.edu).
+
+The QERM program started out as the Mathematical Biology program in 19??, and was originally housed in the ??? Department. In 201? QERM moved from the Graduate School to the College of the Environment.
 
 # FAQ
 
@@ -26,7 +28,3 @@ Unsurprisingly, QERMies apply quantitative tools to ecological and natural resou
 ## Why choose QERM?
 
 As an interdisciplinary program, QERM provides a solid foundation in quantitative methods through the first year coursework, allowing you to apply these tools to many different systems. At the same time, the focus on ecological questions provides the opportunity to develop subject matter expertise in applied problems. Because your office is generally with your advisor's other graduate students, you can also develop communities both with folks in your advisor's primary program and with other QERMies.
-
-# QERM History
-
-The QERM program started out as the Mathematical Biology program in 19??, and was originally housed in the ??? Department. In 201? QERM moved from the Graduate School to the College of the Environment.
