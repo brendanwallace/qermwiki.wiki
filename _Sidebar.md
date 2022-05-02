@@ -5,6 +5,7 @@
 * Housing 
   * [Where should I live?](https://github.com/brendanwallace/qermwiki/wiki/Housing#where-should-i-live) 
   * [How should I find a place?](https://github.com/brendanwallace/qermwiki/wiki/Housing#how-should-i-find-a-place)
+* [Things to do](https://github.com/brendanwallace/qermwiki/wiki/Things-to-do)
 
 ### Navigating Graduate School
 * Funding
