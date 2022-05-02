@@ -4,3 +4,6 @@
 * Housing 
   * [Where should I live?](https://github.com/brendanwallace/qermwiki/wiki/Housing#where-should-i-live) 
   * [How should I find a place?](https://github.com/brendanwallace/qermwiki/wiki/Housing#how-should-i-find-a-place)
+* Funding
+  * [Fellowships](https://github.com/brendanwallace/qermwiki/wiki/Funding#fellowships) 
+  * [Teaching Assistant](https://github.com/brendanwallace/qermwiki/wiki/Funding#teaching-assistant-ta)
