@@ -28,11 +28,6 @@ Yes!
 
 **Harry**: I have always had an interest in ecology and the natural world. Additionally, I developed an appreciation for mathematics as an undergraduate and I desired to marry the two fields. For those reasons, I found QERM to be a natural choice. One of the strengths of the QERM program is that it is extremely flexible. There is room in the program for individuals with a wide array of quantitative and ecological interests. Past and current students are working on problems ranging from fire science, climate change, public health, fisheries and forestry. On the other hand, since the program is small, if you have a fairly niche research topic, your ability to collaborate with other QERM students can be limited in some respects.
 
-# What is your background? 
-
-* **Lily**, 2016 Cohort. In undergraduate I double majored in Applied and Computational Mathematics and Statistics and Environmental Science. 
-* **Sarah**, 2021 Cohort. In undergraduate I double majored in Statistics and Analytics and Art History. I came to QERM directly out of undergrad.
-
 # What is your workload like? I've heard the first year is pretty intense. Have you had time for extracurricular activities?
 
 **Tommy**: First year workload is intense, but I think you'll find that with any program. The classes stretch your thinking, but more so just consume your time. Looking back, I think everyone values the skills and tools they gained during that time regardless of the work load. Things definitely mellow out considerably as you progress past the first year and start working on your thesis. With out a doubt you'll have time for other activities. At least for myself,I think I'd go crazy if I did work all the time so I'm always hoping over to the mountains, running around in parks, going to the coast, etc.. There's got to be an ultimate frisbee club on campus and I know of several disc golf courses.
