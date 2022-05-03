@@ -15,3 +15,7 @@
 * Funding
   * [Fellowships](https://github.com/brendanwallace/qermwiki/wiki/Funding#fellowships) 
   * [Teaching Assistant](https://github.com/brendanwallace/qermwiki/wiki/Funding#teaching-assistant-ta)
+* Choosing an advisor 
+  * [Strategies](https://github.com/brendanwallace/qermwiki/wiki/Choosing-an-Advisor#strategies)
+  * [Logistics](https://github.com/brendanwallace/qermwiki/wiki/Choosing-an-Advisor#logistics)
+  * [Student Advice](https://github.com/brendanwallace/qermwiki/wiki/Choosing-an-Advisor#student-advice)
