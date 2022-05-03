@@ -1,5 +1,3 @@
-# Choosing an advisor 
-
 It's the middle of winter and you're through an entire quarter and are settled in to the next one. Up to now you've (rightfully so) been exclusively focused on cramming material into your head as fast as possible while trying to maintain a semblance of a personal life. But progressively, and more intensely, that pesky question keeps surfacing: What do I want to study?
 
 Let's face it, a large proportion of QERM students don't know what they want to study when they enter the program. In fact that is a key selling point of QERM for a lot of people who don't know exactly which direction they want to go in their studies. Quantitative ecology is a broad (inter-)discipline that covers an extraordinary breadth of potential topics, all of which probably sound interesting. But pressure is building and it's time to initiate serious deliberations about a future direction and start the process of choosing an advisor. This page is designed to guide first year QERM students through this critical process by leveraging the varying philosophies and experiences of the QERM community at large.
