@@ -1,3 +1,5 @@
+### [[Home]]
+
 ### Living in Seattle
 * [[Housing]]
 * [[Things to do]]
