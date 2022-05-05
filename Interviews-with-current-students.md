@@ -138,7 +138,15 @@ Yes!
 
 **Will**: Given the nature of the first year and the program in general, some familiarity with statistics, probability, and/or mathematics is generally advisable. However, it's definitely possible for someone with a biology background to do well in the program. I came into the program having never taken a college-level statistics class, only having a smattering of classes in applied math and probability. I did do some research with mathematical modeling, and I think being comfortable with that is more valuable than having your transcript list a bunch of math classes.
 
-# Which other programs did you consider, and what made you choose QERM at UW
+# Which other programs did you consider, and what made you choose QERM at UW?
+
+**Connie**: I split my applications between applied math departments and ecology departments. My top alternatives were Cornell EEB, UW Applied Math, and UMich AIM. Ultimately I chose QERM because it was the only department to focus entirely on what I wanted to do. In all other cases, I would have had to shoehorn my interests into the program, and would have been restricted to a particular advisor with a particular research interest. Here, I had much more freedom. Also, the community when I visited was tight-knit and fun.
+
+**Brielle**: I decided to come to QERM because when I grow up I want to be a quantitative ecologist that works on resource management problems. There were no other graduate programs that  guaranteed that I would get a degree in a field that I am interested in. I applied to some ecology programs and applied mathematics programs but QERM is unique that it truly integrates ecology and math!
+
+**Anonymous**: I came to QERM because it is an interdisciplinary program combing Statistics and Ecology. Other options that I considered were Statistics PhD and master programs. 
+
+**Anonymous 2**: Because it was in Seattle and the quantitative coursework. In addition to QERM, I applied to UCSB Ecology, Evolution, and Marine Biology program and to Woods Hole Oceanographic Institute.
 
 **Aditya**: I wanted to apply my mathematical skills to ecological problems (broadly speaking) and I found no other programs with the unique balance that QERM has. I was accepted to some other math programs, and some environmental science programs, but QERM matched my interests best. The first year fellowship for incoming students is also very nice.
 
