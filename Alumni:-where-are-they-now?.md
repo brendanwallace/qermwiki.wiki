@@ -1,6 +1,6 @@
 Many alumni have expressed their gratitude for QERM!  
 
-We sent a survey to alumni and we gathered their results here (if you are an alumni, please consider filling out this form [here](https://docs.google.com/forms/d/e/1FAIpQLSf_9xHn96BzK4Z3bdKOR71jBlY4e8MJwIvAOHczfNCswEZ_-Q/viewform?usp=sf_link)
+We sent a survey to alumni and we gathered their results here. If you are an alumni, please consider filling out this form [here](https://docs.google.com/forms/d/e/1FAIpQLSf_9xHn96BzK4Z3bdKOR71jBlY4e8MJwIvAOHczfNCswEZ_-Q/viewform?usp=sf_link)
 Currently, we have a survey size of 10 alumni
 
 1. Alumni degrees earned:
