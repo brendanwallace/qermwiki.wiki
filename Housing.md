@@ -32,14 +32,14 @@ Queen Anne is confusingly sub-divided into Lower Queen Anne and Upper Queen Anne
 
 ## North Seattle (Wedgewood, Bryant, Ravenna, Roosevelt, Northgate, Lake City)
 
-There are a bunch of neighborhoods North of the University District that QERMies have called home. In general it is easier to go North-South in Seattle than East-West (on public transit, at least). Most of these neighborhoods are residential, easy to commute to and from by bus, and generally pretty chill. They are not known for their cuisine or nightlife or anything like that, though there are a lot of nice coffee shops, bakeries, and parks up here. 
+There are a bunch of neighborhoods North of the University District that QERMies have called home. In general it is easier to go North-South in Seattle than East-West (on public transit, at least). Most of these neighborhoods are residential, easy to commute to and from by bus, and generally pretty chill. There are light rail stations in both Northgate and Roosevelt that make getting to campus very easy. They are not known for their cuisine or nightlife or anything like that, though there are a lot of nice coffee shops, bakeries, restaurants, and parks up here. 
 
 ## South Seattle (Central District, Beacon Hill, Leschi, Mount Baker, Columbia City)
 Seattle was and is one of the most segregated cities in the US. You can read more about that [here](https://depts.washington.edu/civilr/segregated.htm) and [here](https://www.kuow.org/stories/why-seattle-so-racially-segregated), but historically South and Central Seattle were the most racially diverse parts of the city. Today, they are rapidly becoming gentrified, especially in areas where public transit is relatively easy (e.g., along the link light-rail). This is not to dissuade you from living in this area (it's awesome!), but it's an important history to be aware of. To get a sense of goings-on in South Seattle, check out their local newspaper, the [South Seattle Emerald](https://southseattleemerald.com/about/). 
 
 ## West Seattle 
 
-There is a neighborhood in Seattle called West Seattle, which is what I'm talking about. NOT the Western side of Seattle. West Seattle is nice, and often affordable, but it is really really far from...everything. 
+There is a neighborhood in Seattle called West Seattle, which is what I'm talking about. NOT the Western side of Seattle. West Seattle is nice, and often affordable, but it is really really far from...everything. Folks who live in West Seattle sometimes commute by water taxi, which can be scenic.
 
 # How should I find a place?
 
