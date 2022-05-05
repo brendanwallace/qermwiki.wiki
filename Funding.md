@@ -63,3 +63,7 @@ QSCI 482 - Statistical Inference
 > Professor Trevor Branch
 
 > Professor - Indro Ganguly
+
+
+
+*** Maybe add a section on Teaching as a funding source (not teaching assistant). Several QERM students have done this (Connie Okasaki, Anne Polyakov, others??) and it is a full-time teaching position. Anne Polyakov did it over the summer for the QSCI 291/292 series, and Connie Okasaki taught QSCI 498 (?) and QERM 381 during fall and spring quarters.
