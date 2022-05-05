@@ -64,6 +64,6 @@ QSCI 482 - Statistical Inference
 
 > Professor - Indro Ganguly
 
+# Teaching Full-Time
 
-
-*** Maybe add a section on Teaching as a funding source (not teaching assistant). Several QERM students have done this (Connie Okasaki, Anne Polyakov, others??) and it is a full-time teaching position. Anne Polyakov did it over the summer for the QSCI 291/292 series, and Connie Okasaki taught QSCI 498 (?) and QERM 381 during fall and spring quarters.
+QERM students also occassionally have the opportunity to teach a class full time as a lecturer. This is a great opportunity for those who wish to gain more teaching experience, although the workload is considerably higher than that for a Teaching Assistant. Several QERM students have done this (Connie Okasaki, Anne Polyakov, others??). Anne Polyakov taught the QSCI 291 and QSCI 292 series in the summer of 2020, and Connie Okasaki taught QSCI 498 (?) and QERM 381 during fall and spring quarters in 2021-2022. 
