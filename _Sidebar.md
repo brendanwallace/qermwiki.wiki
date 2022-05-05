@@ -20,13 +20,13 @@
 
 ## Other
 * [[Soup recipes]]
-+ [[Email listserves]] (which to subscribe to, which to unsubscribe from)
++ [[Email listserves]]
 + [[Seminars]]
 + [[Conferences]]
 + [[Software recommendations/reviews]]
 + [[Course recommendations by department]]
 + [[QERM publications/ presentations page]]
 + [[Departments]]
-+ [[597 seminar tutorials (597 tutorials **are** wiki pages: avoid linking to external pages)]]
++ [[597 seminar tutorials]]
 + [[Applying to QERM? Read this page]]
 + [[Learning resources]]
