@@ -6,7 +6,7 @@
 
 
 # Seattle proper
-One good resource for events happening around the city is [Greater Seattle on the Cheap](https://www.greaterseattleonthecheap.com/).
+Seattle is a vibrant city with a lot to do. One good resource for events around the city is [Greater Seattle on the Cheap](https://www.greaterseattleonthecheap.com/).
 
 ## Sports
 
