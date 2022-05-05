@@ -24,7 +24,7 @@ Mix of students commuting North to the University and tech bros commuting South 
 
 ## Capitol Hill
 
-Home to a ton of nightlife and a large LQBTQIA+ community. More coffee than you can imagine, several nice parks, easy to access other parts of the city via bus or light rail. Rapid gentrification has shot prices up. 
+Home to a ton of nightlife and a large LQBTQIA+ community. Centrally located. More coffee than you can imagine, several nice parks, easy to access other parts of the city via bus or light rail. Rapid gentrification has shot prices up. Volunteer Park is a very nice and large park, with beautiful large spaces, giant seqouias, and the Volunteer Park Conservatory, home to an incredible diversity and number of beautiful plants (and always nice and warm inside). 
 
 ## Queen Anne
 
