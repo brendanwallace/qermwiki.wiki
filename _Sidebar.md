@@ -1,16 +1,12 @@
 ### Living in Seattle
-* Housing 
-  * [Where should I live?](https://github.com/brendanwallace/qermwiki/wiki/Housing#where-should-i-live) 
-  * [How should I find a place?](https://github.com/brendanwallace/qermwiki/wiki/Housing#how-should-i-find-a-place)
-* [Things to do](https://github.com/brendanwallace/qermwiki/wiki/Things-to-do)
-
-- resources
-    - utility discount program
-
-- family is visiting where to take them
-- things to do
-    - hikes
-    - sports leagues in Seattle
+* [[Housing]]
+* [[Things to do]]
+* resources
+    * utility discount program
+* family is visiting where to take them
+* things to do
+    * hikes
+    * sports leagues in Seattle
 
 
 ### Navigating Graduate School
