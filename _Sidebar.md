@@ -10,7 +10,6 @@
 * [[Choosing an advisor]]
 * [[First year curriculum]]
 * [[Choosing thesis topics]]
-* [[Choosing an advisor (first year)]]
 * [[Scripts for contacting professors ]]
 * [[TAing]]
 * [[Real talk: difficulties of graduate school, resources for conflict, mental health, etc. ]]
