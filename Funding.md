@@ -50,6 +50,7 @@ QSCI 381 - Intro to Statistics
 
 QSCI 454 - Intro to Ecological Modeling
 > Professor Tim Essington
+> > Responsibilities include leading lab sections, attending lectures, grading homework (answers and rubrics are provided), holding office hours, helping students with projects and homework, occasionally covering lectures. 
 
 > Professor Connie Okasaki (QERM student)
 
