@@ -1,23 +1,14 @@
 ### Living in Seattle
 * [[Housing]]
 * [[Things to do]]
-* resources
-    * utility discount program
-* family is visiting where to take them
-* things to do
-    * hikes
-    * sports leagues in Seattle
+* [[Resources]]
+* [[Where to take visiting family]]
 
 
 ### Navigating Graduate School
-* Funding
-  * [Fellowships](https://github.com/brendanwallace/qermwiki/wiki/Funding#fellowships) 
-  * [Teaching Assistant](https://github.com/brendanwallace/qermwiki/wiki/Funding#teaching-assistant-ta)
-* Choosing an advisor 
-  * [Strategies](https://github.com/brendanwallace/qermwiki/wiki/Choosing-an-Advisor#strategies)
-  * [Logistics](https://github.com/brendanwallace/qermwiki/wiki/Choosing-an-Advisor#logistics)
-  * [Student Advice](https://github.com/brendanwallace/qermwiki/wiki/Choosing-an-Advisor#student-advice)
-
+* [[Funding]]
+* [[Choosing an advisor]]
+* [[First year curriculum]]
 - First year curriculum, things to review
 - Choosing thesis topics
 - Choosing an advisor (first year)
