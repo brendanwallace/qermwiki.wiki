@@ -18,7 +18,7 @@ Unsurprisingly, QERMies apply quantitative tools to ecological and natural resou
 
 [QERM faculty](https://quantitative.uw.edu/faculty/) are drawn from throughout the University of Washington, including:
 - School of Aquatic and Fisheries Science
-- School of Environmental and Forestry Science
+- School of Environmental and Forest Sciences
 - Biology
 - Statistics
 - Biostatistics
