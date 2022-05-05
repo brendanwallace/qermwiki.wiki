@@ -1,4 +1,4 @@
-# About QERM (start here if you're [thinking of] applying)
+## About QERM (start here if you're [thinking of] applying)
     - history of QERM
     - QERM students
          - Alumni profiles and career paths 
@@ -10,7 +10,7 @@
     - What to do if you get rejected - it is normal!
 
 
-# Navigating grad school/the program
+## Navigating grad school/the program
     - First year curriculum, things to review
     - Choosing thesis topics
     - Choosing an advisor (first year)
@@ -26,7 +26,7 @@
     - QERM library
 
 
-# Living in Seattle page (housing, neighborhoods people like, , etc.)
+## Living in Seattle page (housing, neighborhoods people like, , etc.)
     - resources
         - utility discount program
     - housing
@@ -38,7 +38,7 @@
         - sports leagues in Seattle
 
 
-# Other
+## Other
     - Soup recipes (by season)
     + Email listserves (which to subscribe to, which to unsubscribe from)
     + Seminars
