@@ -6,6 +6,7 @@
 
 
 # Seattle proper
+One good resource for events happening around the city is [Greater Seattle on the Cheap](https://www.greaterseattleonthecheap.com/).
 
 ## Sports
 
